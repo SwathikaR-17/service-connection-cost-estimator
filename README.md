@@ -5,4 +5,4 @@ A web-based platform for estimating new electricity service connection costs and
 ## Project Status
 
 Under development.
-"@ | Set-Content README.md
+| Set-Content README.md
