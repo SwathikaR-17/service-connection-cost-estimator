@@ -10,10 +10,6 @@ class BackendApplicationTests {
 
     @Test
     void contextLoads() {
-	@Test
-	void deliberateFailure() {
-    		org.junit.jupiter.api.Assertions.fail("Testing CI merge protection");
-	}
     }
 
 }
