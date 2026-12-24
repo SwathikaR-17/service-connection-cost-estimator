@@ -1,4 +1,4 @@
-@'
+
 # Service Connection Cost Estimator
 
 A web-based platform for estimating new electricity service connection costs and analyzing revenue patterns using synthetic data and illustrative pricing rules.
@@ -21,12 +21,13 @@ Under development.
 
 ```text
 service-connection-cost-estimator/
-├── frontend/       # React frontend
-├── backend/        # Spring Boot backend
-├── docs/           # Project documentation
-├── .github/        # GitHub templates and workflows
+├── frontend/
+├── backend/
+├── .github/
 ├── docker-compose.yml
 ├── .env.example
 ├── .editorconfig
 ├── .gitignore
+├── README.md
 └── CONTRIBUTING.md
+```
