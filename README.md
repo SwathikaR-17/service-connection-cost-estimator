@@ -1,33 +1,49 @@
 
-# Service Connection Cost Estimator
+## Run the Project Using Docker
 
-A web-based platform for estimating new electricity service connection costs and analyzing revenue patterns using synthetic data and illustrative pricing rules.
+### Prerequisites
+- Docker Desktop installed and running.
+- Git installed.
 
-## Project Status
+### Setup
 
-Under development.
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd service-connection-cost-estimator
+   ```
 
-## Technology Stack
+2. Create your environment file:
+   ```powershell
+   Copy-Item .env.example .env
+   ```
 
-| Layer | Technology |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| Backend | Java, Spring Boot |
-| Database | PostgreSQL |
-| Containerization | Docker, Docker Compose |
-| Build Tool | Maven, npm |
+3. Open `.env` and configure the database credentials.
 
-## Project Structure
+4. Build and start the application:
+   ```bash
+   docker compose up --build
+   ```
 
-```text
-service-connection-cost-estimator/
-├── frontend/
-├── backend/
-├── .github/
-├── docker-compose.yml
-├── .env.example
-├── .editorconfig
-├── .gitignore
-├── README.md
-└── CONTRIBUTING.md
+### Access the Application
+
+- Frontend: http://localhost:3000
+- Backend: http://localhost:8080
+- Backend Health: http://localhost:8080/actuator/health
+- PostgreSQL: localhost:5433
+
+### Stop the Application
+
+Press `Ctrl + C` in the terminal.
+
+To stop and remove containers:
+```bash
+docker compose down
+```
+
+Database data is preserved in the Docker volume.
+
+To remove the database data as well (destructive):
+```bash
+docker compose down -v
 ```
